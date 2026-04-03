@@ -1,0 +1,36 @@
+server:
+  port: 8080
+  mode: debug
+
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  user: root
+  password: root123
+  dbname: cloudpan
+  charset: utf8mb4
+
+redis:
+  host: 127.0.0.1
+  port: 6379
+  password: ""
+  db: 0
+
+minio:
+  endpoint: 127.0.0.1:9000
+  access_key: minioadmin
+  secret_key: minioadmin
+  bucket: cloudpan
+  use_ssl: false
+
+jwt:
+  secret: cloudpan-secret-key-2024
+  expire: 72  # hours
+
+upload:
+  chunk_size: 5242880  # 5MB
+  max_file_size: 10737418240  # 10GB
+  temp_dir: ./tmp/chunks
+
+user:
+  default_space: 10737418240  # 10GB default space
